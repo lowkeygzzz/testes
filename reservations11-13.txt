@@ -1,0 +1,15 @@
+Company:
+Percurso Fenomenal Lda
+Day:
+09/11/2026
+Period:
+11h00 - 13h00
+Reservations:
+Chris Cauly, 11h00, 11h30, baixa, 25
+Frank Gerry, 11h15, 11h45, belem, 40
+Michal Labelle, 11h35, 11h40, minibaixa, 15
+Zacarias Zack, 11h35, 11h45, minibaixa, 15
+Alfonso Dominguez, 11h40, 12h00, castelo, 45
+Chris Melga, 11h40, 12h40, castelo, 45
+Milan Kundera, 11h45, 12h35, sintra, 80
+John Smith, 12h00, 12h05, minibaixa, 20
