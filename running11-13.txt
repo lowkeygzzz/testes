@@ -1,0 +1,17 @@
+Company:
+Percurso Fenomenal Lda
+Day:
+09/11/2026
+Period:
+11h00 - 13h00
+Services:
+BB 99 CD, Carlos Castro, Chris Cauly, 11h00, 11h30, baixa, 25, charges
+HI 34 XC, Alberto Campos, Michal Labelle, 11h35, 11h40, minibaixa, 15, charges
+GD 86 GF, Duarte Silva, Zacarias Zack, 11h35, 11h45, minibaixa, 15, continues
+GD 87 ES, Jonas Sousa, Frank Gerry, 11h15, 11h45, belem, 40, continues
+GD 86 GF, Duarte Silva, Alfonso Dominguez, 11h45, 12h05, castelo, 45, continues
+GD 87 ES, Jonas Sousa, John Smith, 12h00, 12h05, minibaixa, 20, continues
+BB 99 CD, Carlos Castro, _no_client_, 12h30, 12h30, _no_circuit_, 0, standby
+HI 34 XC, Alberto Campos, _no_client_, 12h40, 12h40, _no_circuit_, 0, standby
+GD 86 GF, Duarte Silva, Chris Melga, 12h05, 13h05, castelo, 45, continues
+BB 99 CD, Carlos Castro, Milan Kundera, 12h30, 13h20, sintra, 80, continues

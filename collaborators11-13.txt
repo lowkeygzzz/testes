@@ -1,0 +1,11 @@
+Company:
+Percurso Fenomenal Lda
+Day:
+09/11/2026
+Period:
+11h00 - 13h00
+Collaborators:
+Alberto Campos, 09h25, 01h55
+Carlos Castro, 09h00, 03h05
+Duarte Silva, 09h15, 03h57
+Jonas Sousa, 09h20, 01h35

@@ -1,0 +1,11 @@
+Company:
+Percurso Fenomenal Lda
+Day:
+09/11/2026
+Period:
+11h00 - 13h00
+Vehicles:
+byd, BB 99 CD, 175, 80
+dacia, GD 86 GF, 175, 110
+fiat, GD 87 ES, 130, 110
+jaguar, HI 34 XC, 175, 0
